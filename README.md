@@ -85,11 +85,6 @@
 
 ---
 
-## 📫 ارتباط با من
-
-- **ایمیل:** your.email@example.com
-- **گیت‌هاب:** [github.com/yourusername](https://github.com/yourusername)
-- **لینکدین:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
 
 ---
 
